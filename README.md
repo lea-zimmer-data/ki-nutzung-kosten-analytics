@@ -49,7 +49,7 @@ Die Pipeline macht sie sichtbar (zwei als Test-Warnungen, alle vier in `MART_DAT
 
 **Voraussetzungen:** Python (getestet mit 3.12), ein Snowflake-Konto (ein Testkonto genügt) und Git.
 
-> **Hinweis:** Mein eigenes Snowflake-Testkonto war befristet und läuft Ende November 2026 aus. Das Projekt bleibt hier les- und nachbaubar. Die Pipeline läuft aber nur mit deinem eigenen Konto: Lege dir ein Snowflake-Testkonto an und folge den Schritten unten.
+> **Hinweis:** Mein eigenes Snowflake-Testkonto war befristet und ist abgelaufen. Das Projekt bleibt hier les- und nachbaubar. Die Pipeline läuft aber nur mit deinem eigenen Konto: Lege dir ein Snowflake-Testkonto an und folge den Schritten unten.
 
 ```bash
 # 1. Repository holen
